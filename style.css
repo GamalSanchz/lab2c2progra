@@ -1,0 +1,42 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: #f1f5f9; color: #1e293b; }
+
+header {
+    background: #2563eb; color: #fff;
+    padding: .9rem 1.5rem; font-size: 1.1rem; font-weight: 600;
+    display: flex; justify-content: space-between; align-items: center;
+}
+header a { color: #bfdbfe; text-decoration: none; font-size: .9rem; }
+header a:hover { text-decoration: underline; }
+
+.container { max-width: 700px; margin: 2rem auto; padding: 0 1rem; }
+
+.card {
+    background: #fff; border: 1px solid #e2e8f0;
+    border-radius: 10px; padding: 1.5rem; margin-bottom: 1.5rem;
+}
+.card h3 { color: #2563eb; margin-bottom: 1rem; }
+
+label { display: block; font-size: .85rem; font-weight: 600; color: #64748b; margin: .75rem 0 .25rem; }
+input { width: 100%; padding: .55rem .8rem; border: 1px solid #e2e8f0; border-radius: 6px; font-size: .95rem; }
+input:focus { outline: none; border-color: #2563eb; }
+
+button { margin-top: 1rem; background: #2563eb; color: #fff; border: none;
+    padding: .6rem 1.4rem; border-radius: 6px; cursor: pointer; font-size: .95rem; }
+button:hover { background: #1d4ed8; }
+
+.error   { background: #fee2e2; color: #b91c1c; padding: .5rem .8rem; border-radius: 6px; margin-bottom: .4rem; font-size: .88rem; }
+.success { background: #dcfce7; color: #15803d; padding: .5rem .8rem; border-radius: 6px; margin-bottom: .4rem; font-size: .88rem; }
+.vacio   { color: #94a3b8; text-align: center; padding: 1.5rem 0; }
+
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+th, td { padding: .65rem 1rem; text-align: left; border-bottom: 1px solid #e2e8f0; }
+thead { background: #f8fafc; }
+tbody tr:hover { background: #f8fafc; }
+
+/* Login */
+.login-body { min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #1e3a8a, #2563eb); }
+.login-card { width: 100%; max-width: 360px; }
+.login-card h2 { text-align: center; margin-bottom: 1.2rem; }
+.login-card button { width: 100%; padding: .7rem; margin-top: 1.2rem; }
